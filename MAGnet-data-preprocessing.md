@@ -1,4 +1,4 @@
-MAGnet data processing:
+
 -----------------------
 
 The first step of MAGnet is to load the [raw count file](https://www.dropbox.com/s/4mnd1iassezsr5y/subread_counts_allgood.RDS?dl=0) and the [sample information file](https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0). which includes can be downloaded here.
