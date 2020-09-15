@@ -1,9 +1,7 @@
 MAGnet data processing:
 -----------------------
 
-The first step of MAGnet is to load the {r} \[raw count file\]
-(<a href="https://www.dropbox.com/s/4mnd1iassezsr5y/subread_counts_allgood.RDS?dl=0" class="uri">https://www.dropbox.com/s/4mnd1iassezsr5y/subread_counts_allgood.RDS?dl=0</a>)
-and the sample information file. which includes can be downloaded here.
+The first step of MAGnet is to load the [raw count file](https://www.dropbox.com/s/4mnd1iassezsr5y/subread_counts_allgood.RDS?dl=0) and the [sample information file](). which includes can be downloaded here.
 The below is the R code to process MAGnet dataset:
 
     #Load count data and sample data
