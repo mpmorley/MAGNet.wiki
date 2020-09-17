@@ -1,4 +1,5 @@
 Voom is used for transforming RNAseq data ready for linear modeling to estimate the mean-variance relationship in the dataset.
+
 Step 1 is to make a new conjugate variable disease_race in pData to capture the interaction between the two terms in the linear model.
 
       pData <- pData %>% mutate(disease_race = paste0(race,'_',etiology))
