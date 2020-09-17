@@ -26,4 +26,6 @@ Step 5 is to fit the model in LIMMA and smooth out the standard error by empiric
 
       vfit <- lmFit(v, design)
       vfit <- contrasts.fit(vfit, contrasts=contr.matrix)
-      efit <- eBayes(vfit)     
+      efit <- eBayes(vfit) 
+      #Return results 
+      topTable(efit,coef=1,n=25,p.value=0.05)    
