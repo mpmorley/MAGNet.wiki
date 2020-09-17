@@ -1,4 +1,4 @@
-Voom is used for transforming RNAseq data ready for linear modeling to estimate the mean-variance relationship in the dataset.
+Voom is used for transforming RNAseq data ready for linear modeling to estimate the mean-variance relationship in the dataset. LIMMA is used for identifying differentially expressed genes between two conditions.
 
 Step 1 is to make a new conjugate variable disease_race in pData to capture the interaction between the two terms in the linear model.
 
