@@ -14,3 +14,13 @@ The correction based on FPKM.
       unsup_sva.fpkm = svaseq(as.matrix(FPKM),mod,mod0)
       fpkm.corr <- svaBatchCor(FPKM,mod,mod0,n.sv=24)$corrected
       saveRDS(fpkm.corr,file="data/FPKM_SVA_corrected.RDS")
+
+Including Plots
+---------------
+
+You can also embed plots, for example:
+
+![](data_preprocessing_files/figure-markdown_strict/pressure-1.png)
+
+Note that the `echo = FALSE` parameter was added to the code chunk to
+prevent printing of the R code that generated the plot.
