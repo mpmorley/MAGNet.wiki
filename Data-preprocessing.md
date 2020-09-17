@@ -29,13 +29,3 @@ by gene length )
     y=y[keep,]
     y <- calcNormFactors(y) 
     FPKM <- rpkm(y) #FPKM: normalized by gene length and calculated by edgeR
-
-Including Plots
----------------
-
-You can also embed plots, for example:
-
-![](data_preprocessing_files/figure-markdown_strict/pressure-1.png)
-
-Note that the `echo = FALSE` parameter was added to the code chunk to
-prevent printing of the R code that generated the plot.
