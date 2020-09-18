@@ -8,7 +8,7 @@ Step 2 is to perform the differential expression analysis by DESeq2.
 
      dds <- DESeq(dds)
 
-Step 3 is to exam the results by specifying the comparison groups. For instance, the DE genes between Caucasian and African American in NF, HCM and PPCM. Or the DE genes between DCM, HCM, PPCM and NF in Caucasian or African American.
+Step 3 is to exam the results by specifying the comparison groups. For instance, the DE genes between Caucasian and African American in NF (Non-Failure), HCM and PPCM, or the DE genes between DCM, HCM, PPCM and NF in the population of Caucasian or African American.
 
      results(dds, contrast=list(c("race_Caucasian_vs_AA","etiologyNF.raceCaucasian")))
      results(dds, contrast=list(c("race_Caucasian_vs_AA","etiologyHCM.raceCaucasian")))
