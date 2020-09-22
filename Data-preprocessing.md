@@ -1,13 +1,12 @@
-Step 1 of MAGNet is to git clone the MAGNet directory and download the [count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) into the directory. Then read the count file and the phenotype file into R using the main script [DiffExpressionAnalysis.R](https://github.com/mpmorley/MAGNet/blob/master/bin/DiffExpressionAnalysis.R).
+Step 1 of MAGNet is to git clone the MAGNet directory and download the [count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) into the directory. MAGNet is written in R, so install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html and [Rstudio](https://rstudio.com/products/rstudio/download) according to their webpage.
     
 In bash:
-
+    
     git clone https://github.com/mpmorley/MAGNet
-    cd MAGNet    
-    wget https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0    
+    cd ~/MAGNet
 
-In R:
-
+In R, install the packages and read in the count file and the phenotype file using the main script [DiffExpressionAnalysis.R](https://github.com/mpmorley/MAGNet/blob/master/bin/DiffExpressionAnalysis.R).
+    
     exprs = read_csv('~/MAGnet/Counts.csv')
     pData <- read_csv('~/MAGnet/phenoData.csv') %>% arrange(sample_name)
 
