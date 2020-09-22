@@ -1,6 +1,6 @@
-MAGnet was sequenced in 12 batches. PCA plot shows the batch variations in the first and second principal components. Surrogate variables to
+MAGNet was sequenced in 12 batches. PCA plot shows the batch variations in the first and second principal components. Surrogate variables to
 account source of such variations were calculated using the svaseq function from the SVA package. mod is the model matrix for fitting the
-data while mod0 is the null model being compared to mod. 24 sva principal components have been used for correcting the batch effect. The final corrected results based on CPMs is stored in CPMS\_SVA\_corrected.RDS.
+data while mod0 is the null model being compared to mod. 24 sva principal components have been used for correcting the batch effect. The final corrected results based on CPMs is stored in [CPMS\_SVA\_corrected.RDS](https://www.dropbox.com/s/mpgbhujqezts998/CPMS_SVA_corrected.RDS?dl=0).
 
       mod <- model.matrix(~age+etiology+race+gender, pData)
       mod0 <- model.matrix(~1,data=pData) 
