@@ -36,8 +36,8 @@ counts per million (CPM), and filter out the genes with a low number of counts, 
     keep = rowSums(cpms>0) >=.8*dim(dge)[2]
     cpms = cpms[keep,]
         
-Step 4 is to calculate the Fragments Per Kilobase of transcript per Million mapped reads (FPKM) by edgeR.
+Step 4 is to normalize and calculate the Fragments Per Kilobase of transcript per Million mapped reads (FPKM) by edgeR.
 
-    FPKM =FPKM[keep,]
+    FPKM = FPKM[keep,]
     FPKM <- calcNormFactors(FPKM) 
     FPKM <- rpkm(FPKM) 
