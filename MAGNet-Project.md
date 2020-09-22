@@ -10,9 +10,9 @@
 
 ### Data preprocessing
 
-Step 1 of MAGNet is to git clone the MAGNet directory. MAGNet is a program written in R. So we have to install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their website.
+Step 1 of MAGNet is to git clone the MAGNet directory. MAGNet is a program written in R. So we have to install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their website first.
     
-In bash:
+Then in bash:
     
     git clone https://github.com/mpmorley/MAGNet
     cd ~/MAGNet
