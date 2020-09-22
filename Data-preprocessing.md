@@ -1,4 +1,4 @@
-Step 1 of MAGnet is to make a working directory and download the [raw count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) and the [phenotype file](https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0) into the directory. Then read the count file and phenotype file into R.
+Step 1 of MAGnet is to make a working directory and download the [count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0), the [phenotype file](https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0), and the [gene length file](https://github.com/mpmorley/MAGNet/blob/master/GeneLengths.txt) into the directory. Then read the count file and the phenotype file into R.
     
 In bash:
 
@@ -6,6 +6,7 @@ In bash:
     cd ~/MAGnet
     wget https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0    
     wget https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0
+    wget https://github.com/mpmorley/MAGNet/blob/master/GeneLengths.txt
 
 In R:
 
