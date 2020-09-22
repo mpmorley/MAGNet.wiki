@@ -1,4 +1,4 @@
-# Table of content:
+## Table of content:
 
 1. RNA-Seq
    * Data preprocessing
