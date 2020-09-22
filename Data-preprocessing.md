@@ -1,4 +1,4 @@
-Step 1 of MAGnet is to make a working directory and download the [raw count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) and the [phenotype file] (https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0) into the directory. Then read the count file and phenotype file into R.
+Step 1 of MAGnet is to make a working directory and download the [raw count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) and the [phenotype file](https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0) into the directory. Then read the count file and phenotype file into R.
     
 In bash:
 
@@ -8,6 +8,7 @@ In bash:
     wget https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0
 
 In R:
+
     cts.dedup= readRDS('~/MAGnet/subread_counts_allgood.RDS')
     pData <- read_csv('~/MAGnet/phenoData.csv') %>% arrange(sample_name)
 
