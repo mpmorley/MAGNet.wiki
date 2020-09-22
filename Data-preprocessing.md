@@ -1,10 +1,15 @@
-Step 1 of MAGnet is to load the raw count file
-(subread\_counts\_allgood.RDS) and phenotype file (phenoData.csv) into
-R. The phenotype includes the basic sample information of age, race,
-etiology, weight, height, lv\_mass, LVEF, and etc.
+Step 1 of MAGnet is to make a working directory and download the [raw count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) and the [phenotype file] (https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0) into the directory. Then read the count file and phenotype file into R.
+    
+In bash:
 
-    cts.dedup= readRDS('~/dsdata/RNAseq/data/subread_counts_allgood.RDS')
-    pData <- read_csv('~/dsdata/RNAseq/data/phenoData.csv') %>% arrange(sample_name)
+    mkdir ~/MAGnet
+    cd ~/MAGnet
+    wget https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0    
+    wget https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0
+
+In R:
+    cts.dedup= readRDS('~/MAGnet/subread_counts_allgood.RDS')
+    pData <- read_csv('~/MAGnet/phenoData.csv') %>% arrange(sample_name)
 
 Step 2 is to annotate the genes by ENSEMBL ID.
 
