@@ -9,7 +9,7 @@
 2. eQTL
 
 ### Data preprocessing
-
+[Data preprocessing](### Data preprocessing)
 Step 1 of MAGNet is to git clone the MAGNet directory. MAGNet is a program written in R, so we have to install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their website.
     
 In bash:
