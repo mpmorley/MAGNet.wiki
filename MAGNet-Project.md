@@ -108,7 +108,7 @@ Step 4 is to build the contrast matrix for each comparison.
                       CauDCMvsAADCM=disease_raceCaucasian_DCM-disease_raceAA_DCM,
                       levels = colnames(design))
 
-Step 5 is to fit the model in LIMMA and smooth out the standard error by empirical Bayes.
+Step 5 is to fit the model in LIMMA and smooth out the standard errors by empirical Bayes.
 
       vfit <- lmFit(v, design)
       vfit <- contrasts.fit(vfit, contrasts=contr.matrix)
