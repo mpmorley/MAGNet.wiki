@@ -10,7 +10,7 @@
 
 ### Data preprocessing
 
-Step 1 of MAGNet is to git clone the MAGNet directory and download the [count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) into the directory. MAGNet is written in R, so install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their webpage.
+Step 1 of MAGNet is to git clone the MAGNet directory. MAGNet is a program written in R, so install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their webpage.
     
 In bash:
     
