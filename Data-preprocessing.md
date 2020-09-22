@@ -19,7 +19,7 @@ Step 2 is to annotate the genes by ENSEMBL ID.
 
 Step 3 is to create a DGEList object from the table of counts, compute
 counts per million (CPM), and filter out the genes with low number of
-counts (only keep the genes which have expressions in &gt;80% of
+counts, only keeping the genes which have expressions in &gt;80% of
 samples).
 
     dge <- DGEList(counts=exprs[rownames(exprs) %in% genenames$ENSEMBL,], genes=genenames)
