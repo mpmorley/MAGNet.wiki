@@ -8,7 +8,7 @@
 
 2. eQTL
 
-Data preprocessing
+### Data preprocessing
 
 Step 1 of MAGNet is to git clone the MAGNet directory and download the [count file](https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0) into the directory. MAGNet is written in R, so install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their webpage.
     
@@ -53,6 +53,8 @@ Step 4 is to normalize and calculate the Fragments Per Kilobase of transcript pe
     FPKM = FPKM[keep,]
     FPKM <- calcNormFactors(FPKM) 
     FPKM <- rpkm(FPKM) 
+
+### Batch effect correction
 
 MAGNet was sequenced in 12 batches. PCA plot shows the batch variations in the first and second principal components. Surrogate variables to
 account source of such variations were calculated using the svaseq function from the SVA package. mod is the model matrix for fitting the
