@@ -1,7 +1,7 @@
 ## Table of content:
 
 1. RNA-Seq
-   * [Data preprocessing](https://github.com/mpmorley/MAGNet/wiki/MAGNet-Project/###Data preprocessing)
+   * [Data preprocessing](https://github.com/mpmorley/MAGNet/wiki/MAGNet-Project###Data preprocessing)
    * Batch effect correction
    * LIMMA Voom
    * DESeq2
