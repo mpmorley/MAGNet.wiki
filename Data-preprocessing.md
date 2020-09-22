@@ -26,21 +26,18 @@ Step 2 is to annotate the genes by ENSEMBL ID.
     genenames <- GeneAnnotate(as.character(rownames(exprs)),organism = "human")
     rownames(genenames)=genenames$ENSEMBL
 
-Step 3 is to create a DGEList object from the table of counts, compute
-counts per million (CPM), and filter out the genes with low number of
-counts, only keeping the genes which have expressions in &gt;80% of
-samples).
-
-    dge <- DGEList(counts=exprs[rownames(exprs) %in% genenames$ENSEMBL,], genes=genenames)
+Step 3 is to create a DGEList object from the table of counts by incorporating the gene length information for FPKM normalization, compute
+counts per million (CPM), and filter out the genes with a low number of counts, only keeping the genes that have expressions in &gt;80% of samples.
+    
+    len= fread("GeneLengths.txt")
+    genes= left_join(genenames, len, by="ENSEMBL")    
+    dge <- DGEList(counts=exprs[rownames(exprs) %in% genenames$ENSEMBL,], genes=genes)
     cpms = cpm(dge)
     keep = rowSums(cpms>0) >=.8*dim(dge)[2]
+    cpms = cpms[keep,]
+        
+Step 4 is to calculate the Fragments Per Kilobase of transcript per Million mapped reads (FPKM) by edgeR.
 
-Step 4 is to calculate the FPKM by edgeR (The gene expression normalized
-by gene length )
-
-    len= fread("~/dsdata/RNAseq/data/GeneLengths.txt")
-    genes= left_join(genenames, len, by="ENSEMBL")
-    y <- DGEList(counts=exprs,genes=genes) 
-    y=y[keep,]
-    y <- calcNormFactors(y) 
-    FPKM <- rpkm(y) #FPKM: normalized by gene length and calculated by edgeR
+    FPKM =FPKM[keep,]
+    FPKM <- calcNormFactors(FPKM) 
+    FPKM <- rpkm(FPKM) 
