@@ -1,4 +1,4 @@
-Home
+Table of content:
 
 [Data preprocessing](https://github.com/mpmorley/MAGNet/wiki/Data-preprocessing)
 
