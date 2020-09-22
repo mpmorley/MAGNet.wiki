@@ -9,7 +9,7 @@ In bash:
 
 In R:
 
-    cts.dedup= readRDS('~/MAGnet/subread_counts_allgood.RDS')
+    exprs = read_csv('~/MAGnet/Counts.csv')
     pData <- read_csv('~/MAGnet/phenoData.csv') %>% arrange(sample_name)
 
 Step 2 is to annotate the genes by ENSEMBL ID.
