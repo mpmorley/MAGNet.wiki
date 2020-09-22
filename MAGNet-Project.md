@@ -117,7 +117,7 @@ Step 5 is to fit the model in LIMMA and smooth out the standard error by empiric
       topTable(efit,coef=1,n=25,p.value=0.05) 
 
 ### DESeq2
-We also used DESeq2 to estimate the differential expression genes in MAGNet. Apart from LIMMA, which used a gene-wise linear model linked by a global empirical bayes to capture the shared information between genes, DESeq2 used a negative binomial model to model the gene counts followed by a dispersion shrinkage.
+We also used DESeq2 to estimate the differentially expressed genes in MAGNet. Apart from LIMMA, which used a gene-wise linear model linked by a global empirical bayes to capture the shared information between genes, DESeq2 used a negative binomial model to model the gene counts followed by a dispersion shrinkage.
 
 Step 1 is to load the count data and specify the variables that the counts depend on in design. In our case, the count data depends on the race, etiology, gender, age and the interaction between race and etiology (similar to the race_disease variable in LIMMA).
 
