@@ -5,10 +5,21 @@ In bash:
     git clone https://github.com/mpmorley/MAGNet
     cd ~/MAGNet
 
-In R, install the packages and read in the count file and the phenotype file using the main script [DiffExpressionAnalysis.R](https://github.com/mpmorley/MAGNet/blob/master/bin/DiffExpressionAnalysis.R).
+In R, install the following packages and load these packages into the working directory.
     
-    exprs = read_csv('~/MAGnet/Counts.csv')
-    pData <- read_csv('~/MAGnet/phenoData.csv') %>% arrange(sample_name)
+    setwd('~/MAGNet')
+    library(dplyr)
+    library(readr)
+    library(ExpressExtras)    
+    library(sva)
+    library(limma)
+    library(edgeR)
+    library(DESeq2)
+
+Read in the count file and the phenotype file using the main script [DiffExpressionAnalysis.R](https://github.com/mpmorley/MAGNet/blob/master/bin/DiffExpressionAnalysis.R).
+    
+    exprs = read_csv('https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0)
+    pData <- read_csv('phenoData.csv') %>% arrange(sample_name)
 
 Step 2 is to annotate the genes by ENSEMBL ID.
 
