@@ -2,7 +2,10 @@ Step 1 of MAGnet is to make a working directory and download the [count file](ht
     
 In bash:
 
-    mkdir ~/MAGnet
+    git clone git@github.com:mpmorley/MAGNet.git
+    
+    
+mkdir ~/MAGnet
     cd ~/MAGnet
     wget https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0    
     wget https://www.dropbox.com/s/eihem5fbnkg7bpm/phenoData.csv?dl=0
