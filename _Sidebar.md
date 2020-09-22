@@ -7,3 +7,4 @@ Table of content:
 [LIMMA Voom](https://github.com/mpmorley/MAGNet/wiki/LIMMA-Voom)
 
 [DESeq2](https://github.com/mpmorley/MAGNet/wiki/DESeq2)
+
