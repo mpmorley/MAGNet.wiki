@@ -30,7 +30,7 @@ In R, install the following packages and load the packages into the working dire
 
 Read in the count file and the phenotype file using the main script [DiffExpressionAnalysis.R](https://github.com/mpmorley/MAGNet/blob/master/bin/DiffExpressionAnalysis.R).
     
-    exprs = read_csv('https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0)
+    exprs = read_csv('https://www.dropbox.com/s/i5dthgl5c5ij5gd/Counts.csv?dl=0')
     pData <- read_csv('phenoData.csv') %>% arrange(sample_name)
 
 Step 2 is to annotate the genes by ENSEMBL ID.
