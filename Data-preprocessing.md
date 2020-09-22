@@ -5,7 +5,7 @@ In bash:
     git clone https://github.com/mpmorley/MAGNet
     cd ~/MAGNet
 
-In R, install the following packages and load these packages into the working directory.
+In R, install the following packages and load the packages into the working directory.
     
     setwd('~/MAGNet')
     library(dplyr)
