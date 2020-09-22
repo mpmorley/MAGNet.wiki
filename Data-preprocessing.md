@@ -26,7 +26,7 @@ Step 2 is to annotate the genes by ENSEMBL ID.
     genenames <- GeneAnnotate(as.character(rownames(exprs)),organism = "human")
     rownames(genenames)=genenames$ENSEMBL
 
-Step 3 is to create a DGEList object from the table of counts by incorporating the gene length information for FPKM normalization, compute
+Step 3 is to create a DGEList object from the table of read counts by incorporating the gene length information for FPKM normalization, compute
 counts per million (CPM), and filter out the genes with a low number of counts, only keeping the genes that have expressions in &gt;80% of samples.
     
     len= fread("GeneLengths.txt")
