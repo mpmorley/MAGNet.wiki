@@ -67,7 +67,7 @@ data while mod0 is the null model being compared to mod. 24 sva principal compon
       cpms.corr <- svaBatchCor(cpms,mod,mod0,n.sv=24)$corrected
       saveRDS(cpms.corr,file="CPMS_SVA_corrected.RDS")
 
-Similarly, the correction based on FPKM.
+Similarly, the correction based on FPKM can be obtained using the following code.
 
       unsup_sva.fpkm = svaseq(as.matrix(FPKM),mod,mod0)
       fpkm.corr <- svaBatchCor(FPKM,mod,mod0,n.sv=24)$corrected
