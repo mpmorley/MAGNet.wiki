@@ -1,7 +1,7 @@
 ## Table of content:
 
 1. RNA-Seq
-   * [Data preprocessing](#Data)
+   * [Data preprocessing](#data-preprocessing)
    * [Batch effect correction](#Batch)
    * [LIMMA Voom](###LIMMA)
    * [DESeq2](###DESeq2)
