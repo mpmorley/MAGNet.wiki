@@ -2,9 +2,9 @@
 
 1. RNA-Seq
    * [Data preprocessing](###Data)
-   * Batch effect correction
-   * LIMMA Voom
-   * DESeq2
+   * [Batch effect correction](###Batch)
+   * [LIMMA Voom](###LIMMA)
+   * [DESeq2](###DESeq2)
 
 2. eQTL
 
