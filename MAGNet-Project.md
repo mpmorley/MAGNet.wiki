@@ -12,7 +12,7 @@
 
 Step 1 of the MAGNet project is to git clone the MAGNet directory to your local computer. MAGNet is a program written in R. So we have to install the newest version of [R](https://cran.r-project.org/doc/manuals/r-release/R-admin.html) and [Rstudio](https://rstudio.com/products/rstudio/download) according to their website first.
     
-Then in bash:
+In bash:
     
     git clone https://github.com/mpmorley/MAGNet
     cd ~/MAGNet
