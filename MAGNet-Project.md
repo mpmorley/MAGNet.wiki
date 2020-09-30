@@ -5,6 +5,8 @@
    * [Batch effect correction](#batch-effect-correction)
    * [LIMMA Voom](#limma-voom)
    * [DESeq2](#deseq2)
+   * [Shiny Visualization](https://github.com/bapoorva/MAGNet_browser)
+
 
 2. eQTL
 
@@ -136,3 +138,6 @@ Step 3 is to exam the results by specifying the comparison groups. For instance,
      results(dds, contrast=list(c("etiology_NF_vs_DCM","etiologyNF.raceCaucasian")))
      results(dds, contrast=list(c("etiology_HCM_vs_DCM","etiologyHCM.raceCaucasian")))
      results(dds, contrast=list(c("etiology_PP_vs_DCM","etiologyNF.raceCaucasian")))
+
+### Visualization
+[MAGNet Browser](https://github.com/bapoorva/MAGNet_browser) is an interactive web application built using the R-Shiny framework that makes this data easily accessible to the users.
