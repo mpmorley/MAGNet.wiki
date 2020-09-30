@@ -60,6 +60,9 @@ Step 4 is to normalize and calculate the Fragments Per Kilobase of transcript pe
 
 MAGNet was sequenced in 12 batches. PCA analysis shows that there is variation due to batch and other sources in variation within the first PCA component. Batch correction was not sufficient to correct for this unwanted sources of variations. 
 
+![PCA](https://github.com/mpmorley/MAGNet/blob/master/PCA_original.png)
+
+
 We therefore applied surrogate variant analysis using the svaseq function from the [SVA package](https://www.bioconductor.org/packages/release/bioc/html/sva.html). mod is the model matrix for fitting the
 data while mod0 is the null model being compared to mod. 24 sva principal components have been used for correcting the batch effect. The final corrected result based on CPMs is stored in [CPMS\_SVA\_corrected.RDS](https://www.dropbox.com/s/mpgbhujqezts998/CPMS_SVA_corrected.RDS?dl=0).
 
