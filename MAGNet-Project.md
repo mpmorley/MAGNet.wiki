@@ -140,4 +140,4 @@ Step 3 is to exam the results by specifying the comparison groups. For instance,
      results(dds, contrast=list(c("etiology_PP_vs_DCM","etiologyNF.raceCaucasian")))
 
 ### Visualization
-[MAGNet Browser](https://github.com/bapoorva/MAGNet_browser) is an interactive web application built using the R-Shiny framework that makes this data easily accessible to the users.
+[MAGNet Browser](https://github.com/bapoorva/MAGNet_browser) is an interactive web application built using the R-Shiny framework that makes this data easily accessible to the users while also allowing them to explore the results of the differential expression and eQTL analysis.This  interface can be easily run through R Studio using the Shiny package.
