@@ -19,9 +19,15 @@ In bash:
     git clone https://github.com/mpmorley/MAGNet
     cd ~/MAGNet
 
-In R, install the following packages and load the packages into the working directory.
+In R, set up the working directory and install the latest version of ExpressExtras package by entering the following code.
     
     setwd('~/MAGNet')
+
+    install.packages("remotes")
+    remotes::install_github("Morriseylab/ExpressExtras")
+
+Also, load needed all packages into the working directory.
+    
     library(dplyr)
     library(readr)
     library(ExpressExtras)    
