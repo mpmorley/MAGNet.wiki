@@ -1,4 +1,4 @@
-## Table of content:
+1. ## Table of content:
 
 1. RNA-Seq
    * [Data preprocessing](#data-preprocessing)
@@ -26,7 +26,7 @@ In R, set up the working directory and install the latest version of ExpressExtr
     install.packages("remotes")
     remotes::install_github("Morriseylab/ExpressExtras")
 
-Also, load needed all packages into the working directory.
+Also, load all needed packages into the working directory.
     
     library(dplyr)
     library(readr)
