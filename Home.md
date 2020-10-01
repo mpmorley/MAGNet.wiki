@@ -49,7 +49,7 @@ Step 2 is to annotate the genes by ENSEMBL ID.
 Step 3 is to create a DGEList object from the table of read counts by incorporating the gene length information for FPKM normalization, compute
 counts per million (CPM), and filter out the genes with a low number of counts, only keeping the genes that have expressions in &gt;80% of samples.
     
-    len= fread("GeneLengths.txt")
+    len= read_table2("GeneLengths.txt")
     genes= left_join(genenames, len, by="ENSEMBL")    
     dge <- DGEList(counts=exprs[rownames(exprs) %in% genenames$ENSEMBL,], genes=genes)
     cpms = cpm(dge)
